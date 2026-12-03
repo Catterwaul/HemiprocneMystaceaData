@@ -23,7 +23,7 @@ _ = Package(
 var modules: [Module] {
   [ .init(
       target: .macro(name: .LibraryName.macros, path: .macros),
-      externalDependencies: [.Swift.macros]
+      externalDependencies: [.Catterwaul.hmSyntax, .Swift.macros]
     ),
     .init(
       target: .target(name: .LibraryName.unsuffixed, path: "Sources"),
@@ -105,6 +105,7 @@ extension Module.ExternalDependency {
 
   enum Catterwaul {
     static var hmCollections: Module.ExternalDependency { hm("Collections") }
+    static var hmSyntax: Module.ExternalDependency { hm("Syntax") }
     static var initializable: Module.ExternalDependency { dependency(name: "Initializable") }
     static var not: Module.ExternalDependency { dependency(name: "Not") }
 

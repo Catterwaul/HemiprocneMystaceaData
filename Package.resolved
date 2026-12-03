@@ -1,5 +1,5 @@
 {
-  "originHash" : "b6505936d9068a8695fe86d3b0d0d405c3b08f90106ab7ff6a394c61f9b400e5",
+  "originHash" : "96d2bab1e0ccfc7f49ddf2b19270c63492a7c7583a50653394b2c1a88d9e4557",
   "pins" : [
     {
       "identity" : "and",
@@ -29,6 +29,15 @@
       }
     },
     {
+      "identity" : "hemiprocnemystaceasyntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Catterwaul/HemiprocneMystaceaSyntax",
+      "state" : {
+        "branch" : "main",
+        "revision" : "e2f094566db7799cc049e86cc68af6968b5cdcc2"
+      }
+    },
+    {
       "identity" : "initializable",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Catterwaul/Initializable",
@@ -44,6 +53,15 @@
       "state" : {
         "branch" : "main",
         "revision" : "40188ef5bc1f444a0caa54832c2d1f4f28e9527f"
+      }
+    },
+    {
+      "identity" : "swift-algorithms",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-algorithms",
+      "state" : {
+        "branch" : "main",
+        "revision" : "8fdd7fe21dc07a4538d6b3b7c873f497ab4d60fe"
       }
     },
     {
@@ -71,6 +89,15 @@
       "state" : {
         "revision" : "b45d1f2ed151d057b54504d653e0da5552844e34",
         "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swift-numerics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-numerics.git",
+      "state" : {
+        "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version" : "1.1.1"
       }
     },
     {

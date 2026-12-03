@@ -8,6 +8,9 @@ import SwiftData
 /// It can't be generated along with the relationship, because `@Model` only persists the properties that are written out.
 ///
 /// The files that use this macro need `import HMData` and `import typealias HMCollections.SortedArray`.
+///
+/// The property is as accessible as its class: `public`, `package` or internal.
+/// The stored relationship is usually `private`, so it can't say what access its class wants.
 @attached(peer, names: arbitrary)
 public macro RuntimeSorted() = #externalMacro(module: "HMDataMacros", type: "RuntimeSortedMacro")
 

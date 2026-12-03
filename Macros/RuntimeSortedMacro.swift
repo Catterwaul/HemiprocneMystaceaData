@@ -1,3 +1,4 @@
+import HMSyntax
 import SwiftSyntax
 import SwiftSyntaxBuilder
 import SwiftSyntaxMacros
@@ -28,6 +29,7 @@ extension RuntimeSortedMacro: PeerMacro {
       """
       /// Always sorted. Assigning replaces the \(raw: property), and deletes the ones that are no longer included,
       /// because a model that belongs to no owner would otherwise stay in the store and sync.
+      \(AccessLevel(attachedTo: declaration, in: context).modifier)
       var \(raw: property): SortedArray<\(element.trimmed).Comparator> {
         get { self[sorted: \\.\(raw: persisted)] }
         set { self[sorted: \\.\(raw: persisted)] = newValue }
